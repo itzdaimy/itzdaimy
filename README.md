@@ -1,59 +1,41 @@
 <div align="center">
-  <h1>Hi there, I'm Daimy 👋</h1>
-  <img src="https://komarev.com/ghpvc/?username=itzdaimy" alt="Profile Views" />
+  <h1>Hey, I'm Daimy 👋</h1>
+  <p>Full-stack developer · Native Windows development · Game modding</p>
+  <p>
+    <a href="https://beamfinds.com">BeamFinds</a> ·
+    <a href="https://gta6mods.site">GTA 6 Mods</a> ·
+    <a href="https://discord.gg/beamfinds">Discord</a>
+  </p>
 </div>
 
----
+I build software for gaming and modding communities, ranging from full-stack platforms and backend infrastructure to native Windows applications, game plugins and developer tools.
 
-## 👨‍💻 About Me
+## What I'm working on
 
-*   🔭 I’m currently working on **BeamFinds**: A BeamNG modding website. 
-*   💻 My primary focus is **Full-Stack Web Development**, with a heavy emphasis on **Backend** logic and performance.
-*   📫 How to reach me: [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/beamfinds)
+- **[BeamFinds](https://beamfinds.com)** — a modding platform for BeamNG.drive, with ongoing work on mod security scanning, a Rust/Tauri desktop mod manager and the infrastructure behind the platform.
+- **[GTA 6 Mods](https://gta6mods.site)** — a platform for discovering and sharing GTA VI mods, including tooling for mod developers and integrated mod updates.
+- **Game modding** — developing open-source C++ plugins and companion applications for offline GTA VI story mode, primarily using the VISE SDK.
 
----
+## Featured open-source projects
 
-## 🛠️ Tech Stack & Tools
+| Project | Description |
+| :--- | :--- |
+| **[Veyron](https://github.com/itzdaimy/Veyron)** | A native C++ trainer and mod menu for offline GTA VI story mode. |
+| **[RealDeath](https://github.com/itzdaimy/RealDeath)** | An immersive emergency services and hospital respawn system for GTA VI. |
+| **[LeonidaCord](https://github.com/itzdaimy/LeonidaCord)** | Discord Rich Presence for GTA VI, with optional live gameplay activity. |
+| **[Ringtone6](https://github.com/itzdaimy/Ringtone6)** | A Windows application for customizing and restoring in-game phone ringtones. |
+| **[Diamond Casino](https://github.com/itzdaimy/DiamondCasino)** | An in-game phone app for offline story mode, using only in-game currency. |
+| **[GTA 6 Mods Update SDK](https://github.com/gta6mods-site/sdk)** | An update library for mod developers, supporting C, C++ and Luau integrations. |
+| **[247afk MCP Server](https://github.com/itzdaimy/247afk-MCP-Server)** | An MCP server that lets AI assistants interact with the 247afk block editor. |
 
-**Languages**
-<br/>
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
+## Technologies I work with
 
-**Frontend & Mobile**
-<br/>
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | C++, C#, Rust, JavaScript, TypeScript, Lua |
+| **Web** | React, Vite, Node.js, Express |
+| **Native & desktop** | Tauri, .NET, Win32, VISE SDK |
+| **Data & infrastructure** | MySQL, Redis, SQLite, Linux, Nginx, Cloudflare R2 |
+| **Development & releases** | Git, GitHub Actions, CMake, Inno Setup |
 
-**Backend & Databases**
-<br/>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
----
-
-## 🚀 Highlighted Projects
-
-| Project | Description | Tech Used |
-|---------|-------------|-----------|
-| **[SnapCloud](#)** | Screenshot-to-cloud automation tool. | `Flutter` `Node.js` `React` |
-| **[BeamFinds](https://discord.gg/beamfinds)** | A modding hub for BeamNG enthusiasts. | `React` `Node.js` `Electron` |
-
----
-
-## 📊 GitHub Stats & Activity
-
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=itzdaimy&theme=dark" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-profile-trophy.vercel.app/?username=itzdaimy&theme=radical&no-bg=true&margin-w=4" alt="Trophies" />
-</div>
+I'm particularly interested in performance, software security, automation and building tools that make modding easier for both players and developers.
