@@ -6,6 +6,7 @@
     <a href="https://gta6mods.site">GTA 6 Mods</a> ·
     <a href="https://discord.gg/beamfinds">Discord</a>
   </p>
+  <img src="https://komarev.com/ghpvc/?username=itzdaimy" alt="Profile Views" />
 </div>
 
 I build software for gaming and modding communities, ranging from full-stack platforms and backend infrastructure to native Windows applications, game plugins and developer tools.
